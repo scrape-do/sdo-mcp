@@ -11,8 +11,8 @@ Works in Claude Code and in Cowork running on your computer. It runs the
 
 ### 1. Get your API token
 
-Sign in at [app.scrape.do](https://app.scrape.do) (a free plan is available)
-and copy the API token shown on the dashboard.
+Sign in at [dashboard.scrape.do](https://dashboard.scrape.do) (a free plan is
+available) and copy the API token shown on the dashboard.
 
 ### 2. Install the `sdo-mcp` program
 
@@ -72,8 +72,8 @@ as commands.
 - **The Scrape.do tools don't appear:** run `sdo-mcp version` in a terminal.
   If it isn't found, repeat step 2, then restart Claude.
 - **"refused token" or no credits:** check the token and your plan at
-  [app.scrape.do](https://app.scrape.do). To change the token, reinstall the
-  plugin or update it in the plugin's settings.
+  [dashboard.scrape.do](https://dashboard.scrape.do). To change the token,
+  reinstall the plugin or update it in the plugin's settings.
 
 ## Privacy Policy
 

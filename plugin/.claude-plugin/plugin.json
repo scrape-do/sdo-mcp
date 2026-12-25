@@ -15,7 +15,7 @@
     "sdo_token": {
       "type": "string",
       "title": "Scrape.do API token",
-      "description": "Your API token from https://app.scrape.do (Dashboard). It is stored in your system's secure credential store.",
+      "description": "Your API token from the Scrape.do dashboard (https://dashboard.scrape.do). It is stored in your system's secure credential store.",
       "required": true,
       "sensitive": true
     }
