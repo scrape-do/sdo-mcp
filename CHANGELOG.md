@@ -10,9 +10,11 @@ Before 1.0, a minor version may contain breaking changes; each is marked **Break
 ### Added
 
 - Every tool in `tools/list` carries a `title` and MCP tool annotations
-  (`readOnlyHint`, `destructiveHint`, `openWorldHint`), as the Claude and
-  ChatGPT directories require: `scrape` and `scrape_plugin` are read-only and
-  open-world, the create tools write, and `async_job_cancel` is destructive.
+  (`readOnlyHint`, `destructiveHint`, `idempotentHint`, `openWorldHint`), as
+  the Claude and ChatGPT directories require: `scrape` and `scrape_plugin` are
+  read-only and open-world, the create tools write, `async_job_create` (whose
+  options may set any HTTP method) and `async_job_cancel` are destructive, and
+  `async_job_cancel` is idempotent.
 - A Claude plugin in `plugin/` (Claude Code and Cowork) that runs
   `sdo-mcp serve` and asks for the API token at install, and a marketplace in
   `.claude-plugin/marketplace.json`:

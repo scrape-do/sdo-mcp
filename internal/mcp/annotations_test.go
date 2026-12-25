@@ -33,7 +33,7 @@ func TestToolAnnotations(t *testing.T) {
 		if tl.Title == "" || tl.Annotations["title"] != tl.Title {
 			t.Errorf("%s: title %q, annotations %v", tl.Name, tl.Title, tl.Annotations)
 		}
-		for _, k := range []string{"readOnlyHint", "destructiveHint", "openWorldHint"} {
+		for _, k := range []string{"readOnlyHint", "destructiveHint", "idempotentHint", "openWorldHint"} {
 			if _, ok := tl.Annotations[k].(bool); !ok {
 				t.Errorf("%s: %s missing", tl.Name, k)
 			}
