@@ -11,6 +11,9 @@
   "repository": "https://github.com/scrape-do/sdo-mcp",
   "license": "Apache-2.0",
   "keywords": ["web-scraping", "scraping", "proxy", "google-search", "amazon", "mcp"],
+  "network": {
+    "hosts": ["api.scrape.do", "q.scrape.do"]
+  },
   "userConfig": {
     "sdo_token": {
       "type": "string",
