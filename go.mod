@@ -3,8 +3,8 @@ module github.com/scrape-do/sdo-mcp
 go 1.26.9
 
 require (
-	github.com/scrape-do/sdo-go v0.2.1
-	golang.org/x/text v0.43.0
+	github.com/scrape-do/sdo-go v0.2.2
+	golang.org/x/text v0.45.0
 )
 
-require github.com/andybalholm/brotli v1.2.8 // indirect
+require github.com/andybalholm/brotli v1.3.0 // indirect
