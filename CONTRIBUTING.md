@@ -30,7 +30,7 @@ here, and do not let this server drift from what the SDK already decided.**
 
 ## Prerequisites
 
-- **Go 1.26.9 or newer** (the `go` directive in `go.mod`, matching `sdo-go`'s floor; CI tests 1.26 and 1.27, the two supported releases). Check with `go version`; do not use features that raise the minimum.
+- **Go 1.26.12 or newer** (the `go` directive in `go.mod`, matching `sdo-go`'s floor; CI tests 1.26 and 1.27, the two supported releases). Check with `go version`; do not use features that raise the minimum.
 - Nothing else: `go.mod` pins the [`sdo-go`](https://github.com/scrape-do/sdo-go) SDK to a released version, which `go` fetches from the module proxy. A local SDK checkout is only needed to work against unreleased SDK changes (below).
 - A POSIX-ish shell for the commands below. Everything works from the repo root.
 
