@@ -21,7 +21,8 @@ Before 1.0, a minor version may contain breaking changes; each is marked **Break
   `sdo-mcp serve` and asks for the API token at install, and a marketplace in
   `.claude-plugin/marketplace.json`: in Claude Code, run
   `/plugin marketplace add scrape-do/sdo-mcp`, then
-  `/plugin install scrape-do@scrape-do`.
+  `/plugin install scrape-do@scrape-do` (or, from a shell,
+  `claude plugin install scrape-do --marketplace scrape-do/sdo-mcp`).
 
 ### Security
 
@@ -36,8 +37,8 @@ Before 1.0, a minor version may contain breaking changes; each is marked **Break
 
 ### Changed
 
-- Dependencies: `github.com/scrape-do/sdo-go` v0.2.3 (from v0.2.2, which also
-  requires Go 1.26.12) and `golang.org/x/text` v0.45.0.
+- Dependencies: `github.com/scrape-do/sdo-go` v0.2.3 (from v0.2.2; v0.2.3 also
+  requires Go 1.26.12) and `golang.org/x/text` v0.45.0 (from v0.44.0).
 
 ## [0.3.2] - 2026-11-30
 
