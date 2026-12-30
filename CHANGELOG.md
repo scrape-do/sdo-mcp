@@ -7,6 +7,8 @@ Before 1.0, a minor version may contain breaking changes; each is marked **Break
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-30
+
 ### Added
 
 - Every tool in `tools/list` carries a `title` and MCP tool annotations
@@ -17,8 +19,9 @@ Before 1.0, a minor version may contain breaking changes; each is marked **Break
   `async_job_cancel` is idempotent.
 - A Claude plugin in `plugin/` (Claude Code and Cowork) that runs
   `sdo-mcp serve` and asks for the API token at install, and a marketplace in
-  `.claude-plugin/marketplace.json`:
-  `/plugin install scrape-do --marketplace scrape-do/sdo-mcp`.
+  `.claude-plugin/marketplace.json`: in Claude Code, run
+  `/plugin marketplace add scrape-do/sdo-mcp`, then
+  `/plugin install scrape-do@scrape-do`.
 
 ### Security
 
@@ -27,7 +30,14 @@ Before 1.0, a minor version may contain breaking changes; each is marked **Break
   from `sdo-mcp`: four in `net/http` (GO-2026-6859, GO-2026-7049, GO-2026-7051,
   GO-2026-7052) and one in `crypto/x509` (GO-2026-6809). Release binaries are
   built with Go 1.27.5 or newer, which also fixes GO-2026-7038 in
-  `encoding/json`.
+  `encoding/json`. The v0.3.2 binaries were built with Go 1.27.4, so this
+  release also fixes GO-2026-7038, GO-2026-7049, GO-2026-7051 and GO-2026-7052
+  for binary users.
+
+### Changed
+
+- Dependencies: `github.com/scrape-do/sdo-go` v0.2.3 (from v0.2.2, which also
+  requires Go 1.26.12) and `golang.org/x/text` v0.45.0.
 
 ## [0.3.2] - 2026-11-30
 
@@ -132,7 +142,8 @@ unchanged.
   GitHub Release after a maintainer's approval. See README "Install" and
   SECURITY.md.
 
-[Unreleased]: https://github.com/scrape-do/sdo-mcp/compare/v0.3.2...HEAD
+[Unreleased]: https://github.com/scrape-do/sdo-mcp/compare/v0.4.0...HEAD
+[0.4.0]: https://github.com/scrape-do/sdo-mcp/compare/v0.3.2...v0.4.0
 [0.3.2]: https://github.com/scrape-do/sdo-mcp/compare/v0.3.1...v0.3.2
 [0.3.1]: https://github.com/scrape-do/sdo-mcp/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/scrape-do/sdo-mcp/compare/v0.2.0...v0.3.0

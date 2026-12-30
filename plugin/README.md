@@ -40,7 +40,8 @@ Check it worked: `sdo-mcp version` prints a version number.
 Install Scrape.do from the plugin directory, or in Claude Code run:
 
 ```
-/plugin install scrape-do --marketplace scrape-do/sdo-mcp
+/plugin marketplace add scrape-do/sdo-mcp
+/plugin install scrape-do@scrape-do
 ```
 
 When asked, paste your API token. It is kept in your system's secure

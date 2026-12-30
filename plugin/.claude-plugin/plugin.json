@@ -1,7 +1,7 @@
 {
   "name": "scrape-do",
   "displayName": "Scrape.do",
-  "version": "0.3.1",
+  "version": "0.4.0",
   "description": "Scrape any web page, Google Search, Amazon and Walmart data through Scrape.do's anti-bot proxy network, and run large async scraping jobs. Requires the sdo-mcp program and a Scrape.do API token.",
   "author": {
     "name": "Scrape.do",
