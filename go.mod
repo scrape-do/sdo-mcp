@@ -3,7 +3,7 @@ module github.com/scrape-do/sdo-mcp
 go 1.26.12
 
 require (
-	github.com/scrape-do/sdo-go v0.2.2
+	github.com/scrape-do/sdo-go v0.2.3
 	golang.org/x/text v0.45.0
 )
 
