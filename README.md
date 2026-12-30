@@ -99,7 +99,7 @@ Windows), `LICENSE`, `NOTICE`, `README.md`, `CHANGELOG.md` and
 published only after a maintainer approves; see
 [CONTRIBUTING.md](CONTRIBUTING.md#releasing).
 
-With a Go toolchain (Go 1.26.9 or newer) you can instead install from source:
+With a Go toolchain (Go 1.26.12 or newer) you can instead install from source:
 
 ```sh
 go install github.com/scrape-do/sdo-mcp/cmd/sdo-mcp@latest   # installs a binary named sdo-mcp
