@@ -170,7 +170,9 @@ jobs:
           cd dist
           case "$ARCHIVE" in
             windows_*)
-              unzip -q "sdo-mcp_${version}_${ARCHIVE}.zip" -d unpacked
+              # The Windows runner images no longer ship unzip; Windows' own tar
+              # (bsdtar) reads zip archives on every supported image.
+              mkdir unpacked && "$(cygpath "$SYSTEMROOT")/System32/tar.exe" -xf "sdo-mcp_${version}_${ARCHIVE}.zip" -C unpacked
               bin=unpacked/sdo-mcp.exe ;;
             *)
               mkdir unpacked && tar -xzf "sdo-mcp_${version}_${ARCHIVE}.tar.gz" -C unpacked

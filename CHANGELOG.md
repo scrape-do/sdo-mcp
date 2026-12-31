@@ -7,6 +7,18 @@ Before 1.0, a minor version may contain breaking changes; each is marked **Break
 
 ## [Unreleased]
 
+## [0.4.1] - 2026-12-31
+
+The same code as 0.4.0. The v0.4.0 tag was pushed, but its release workflow
+stopped before publishing because the Windows runner images no longer ship
+`unzip`, so v0.4.0 has no GitHub Release, Homebrew or Scoop package. Install
+0.4.1 instead.
+
+### Fixed
+
+- Release workflow: the Windows smoke test unpacks the zip archive with
+  Windows' own `tar` instead of `unzip`.
+
 ## [0.4.0] - 2026-12-30
 
 ### Added
@@ -143,7 +155,8 @@ unchanged.
   GitHub Release after a maintainer's approval. See README "Install" and
   SECURITY.md.
 
-[Unreleased]: https://github.com/scrape-do/sdo-mcp/compare/v0.4.0...HEAD
+[Unreleased]: https://github.com/scrape-do/sdo-mcp/compare/v0.4.1...HEAD
+[0.4.1]: https://github.com/scrape-do/sdo-mcp/compare/v0.4.0...v0.4.1
 [0.4.0]: https://github.com/scrape-do/sdo-mcp/compare/v0.3.2...v0.4.0
 [0.3.2]: https://github.com/scrape-do/sdo-mcp/compare/v0.3.1...v0.3.2
 [0.3.1]: https://github.com/scrape-do/sdo-mcp/compare/v0.3.0...v0.3.1
